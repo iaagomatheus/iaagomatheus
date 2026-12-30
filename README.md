@@ -1,16 +1,15 @@
-## Hi there 👋
+## Olá, eu sou o Iago Matheus 👋
 
-<!--
-**iaagomatheus/iaagomatheus** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Infraestrutura e Cibersegurança** | Experiência em TI com servidores Linux em ambientes de produção. Monitoro, investigo e resolvo falhas com Linux, Zabbix, Grafana e Wazuh.
 
-Here are some ideas to get you started:
+📍 Uberaba, MG · Disponível para trabalho em Uberaba e remoto
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📊 Projeto em destaque
+
+| Projeto | O que ele faz | Ferramentas |
+|---|---|---|
+| [Mini SOC Linux](https://github.com/iaagomatheus/mini-soc-linux) | Detecta, investiga e documenta incidentes em um servidor Linux | Wazuh, Bash, MITRE ATT&CK |
+
+## 🛠️ Stack
+
+Linux · Redes · Wazuh · Zabbix · Grafana · Docker · CI/CD · SQL Server
