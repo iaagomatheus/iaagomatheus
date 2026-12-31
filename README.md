@@ -1,6 +1,6 @@
 ## Olá, eu sou o Iago Matheus 👋
 
-**Infraestrutura e Cibersegurança** | Experiência em TI com servidores Linux em ambientes de produção. Monitoro, investigo e resolvo falhas com Linux, Zabbix, Grafana e Wazuh.
+**Cibersegurança e Infraestrutura** | Experiência em TI com servidores Linux em ambientes de produção. Monitoro, investigo e resolvo falhas com Linux, Zabbix, Grafana e Wazuh.
 
 📍 Uberaba, MG · Disponível para trabalho em Uberaba e remoto
 
